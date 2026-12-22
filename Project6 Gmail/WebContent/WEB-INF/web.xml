@@ -10,15 +10,7 @@
     <welcome-file>default.jsp</welcome-file>
   </welcome-file-list>
   
-  <servlet>
-  <servlet-name>a</servlet-name>
-  <servlet-class>com.cji.cntroller.SignInServlet</servlet-class>
-  </servlet>
-  
-  <servlet-mapping>
-  <servlet-name>a</servlet-name>
-  <url-pattern>/SignInServlet</url-pattern>
-  </servlet-mapping>
+  <!-- Servlets are mapped with @WebServlet annotations in src/com/cji/controller. -->
   
    
 </web-app>
